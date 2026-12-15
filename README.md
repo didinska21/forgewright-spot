@@ -24,7 +24,9 @@ Mouse or keyboard: arrows move the brass lens, Enter marks a slip, `H` hint,
 
 Modes: Investigation (the twelve ateliers in order), Interrogation (blitz),
 Cold Case (daily seed), Restoration (zen), Blink Lab, and Master Forger
-(subtler slips, double score).
+(subtler slips, double score). The first wrong click of each case is free,
+proof eases suspicion, and the accuse bonus decays as evidence mounts —
+calling it at 5 of 12 slips pays +570, at 11 of 12 only +210.
 
 ## Hand in
 
