@@ -36,3 +36,9 @@ to `/output` and writes `dossier.json` with the vendored make.fun library:
     mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 MIT licensed. All art is drawn in code; all sound is synthesized.
+
+Source layout: `game/src/scenes.js` (the twelve ateliers),
+`painters.js` (every brushstroke), `differences.js` (the forger's nine
+kinds of slip and the accuse economy), `hud.js` (frames, evidence tags,
+suspicion meter), `input.js` (mouse and keyboard lens), `audio.js`
+(synthesized paper and brass), `main.js` (the case state machine).
